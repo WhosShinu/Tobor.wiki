@@ -19,4 +19,6 @@ _Tobor GitHub_
 
 [Moderation System](https://github.com/WhosShinu/Tobor/wiki/Moderation-System)
 
+[Might add Might not](https://github.com/WhosShinu/Tobor/wiki/Tobor-Ideas)
+
 [Credits](https://github.com/WhosShinu/Tobor/wiki/Credits)

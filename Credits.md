@@ -2,6 +2,6 @@
 ***
 Tobor Credits;
 
-Coding - [WhosShinu](https://github.com/whosshinu)
+Coding; [WhosShinu](https://github.com/whosshinu)
 
 pretty empty here lol

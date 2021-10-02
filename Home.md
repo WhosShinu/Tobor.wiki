@@ -15,6 +15,8 @@ _Tobor GitHub_
 
 [Log](https://github.com/WhosShinu/Tobor/projects/1)
 
+[Discussion](https://github.com/WhosShinu/Tobor/discussions)
+
 [Features](https://github.com/WhosShinu/Tobor/wiki/Tobor-Features)
 
 [Moderation System](https://github.com/WhosShinu/Tobor/wiki/Moderation-System)

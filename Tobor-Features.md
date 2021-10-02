@@ -12,4 +12,10 @@
 
 //
 
+4. Fun & Games;
 
+Trivia - Answer the question. Get it right u win, get it wrong you lose.
+
+Tic-Tac-Toe - Everyone knows this game.
+
+Land-Mine - Choose a Number and a Letter from a Field. Step on an unlucky Field means you blow up.

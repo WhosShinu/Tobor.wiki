@@ -1,6 +1,6 @@
 ## тσвσя - мακıпɢ Dıscσяɔ εαƨıεя.
 ***
-Here's a full view of the Moderation-System of Tobor; _`03.10.2021`_
+Here's a full view of the Moderation-System of Tobor; _`03.10.2021 v0.2`_
 ***
 `t?ban` Command to Ban Members
 
@@ -14,5 +14,5 @@ Here's a full view of the Moderation-System of Tobor; _`03.10.2021`_
 
 `t?lockdown` Locks all Channels
 
-⚠️ This Command can only be used by Admins or Higher, be careful with it. Write `t?lockdown` again to undo.
+⚠️ This Command can only be used by role with Admin Permissions, be careful with it. Write `t?lockdown` again to undo.
 ***

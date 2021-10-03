@@ -4,6 +4,8 @@ Version: v0.2
 
 Creator: WhosShinu
 ***
+_Most Recent Log;_ Added Tobor `v0.2`
+***
 Welcome to the _Tobor_ Wiki on GitHub! Tobor is an Discord A.I. _BOT_ with many _(many)_ features.
 
 Tobor is constantly being worked on in my freetime. You can find a list of informations on the Wiki.

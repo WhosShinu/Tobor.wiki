@@ -23,5 +23,9 @@ We added a bit to the Moderation System to Tobor.
 `03.10.2021` _Version Update_
 
 Updated Tobor to Version `v0.2`
+
+`03.10.2021` _Version Update_
+
+Updated Tobor to Version `v0.3`
 ***
 `04.10.2021` _///_

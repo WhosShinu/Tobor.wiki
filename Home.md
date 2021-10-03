@@ -1,6 +1,6 @@
 ## тσвσя - мακıпɢ Dıscσяɔ εαƨıεя.
 ***
-Version: v0.1
+Version: v0.2
 
 Creator: WhosShinu
 ***

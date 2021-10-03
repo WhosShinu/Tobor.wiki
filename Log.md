@@ -21,5 +21,9 @@ _new commands;_
 `t?lockdown` Locks all Channels
 
 ⚠️ This Command can only be used by Admins or Higher, be careful with it. Write `t?lockdown` again to undo.
+
+`03.10.2021` _Version Update_
+
+Updated Tobor to Version `v0.2`
 ***
 `04.10.2021` _///_

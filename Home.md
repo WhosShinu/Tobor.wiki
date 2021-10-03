@@ -13,7 +13,7 @@ _Tobor GitHub_
 
 [Issues](https://github.com/WhosShinu/Tobor/issues)
 
-[Log](https://github.com/WhosShinu/Tobor/projects/1)
+[Lists](https://github.com/WhosShinu/Tobor/projects/1)
 
 [Discussion](https://github.com/WhosShinu/Tobor/discussions)
 

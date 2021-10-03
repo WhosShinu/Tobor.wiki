@@ -3,6 +3,8 @@
 Version: v0.3
 
 Creator: WhosShinu
+
+Designer: beansdoesart
 ***
 Most Recent Log; _Added Tobor Version `v0.3`_
 ***

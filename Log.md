@@ -18,7 +18,7 @@ We added a bit to the Moderation System to Tobor.
 
 `t?lockdown` Locks all Channels
 
-⚠️ This Command can only be used by Admins or Higher, be careful with it. Write `t?lockdown` again to undo.
+⚠️ This Command can only be used by role with Admin Permissions, be careful with it. Write `t?lockdown` again to undo.
 
 `03.10.2021` _Version Update_
 

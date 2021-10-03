@@ -4,9 +4,7 @@ Tobor Update-Log
 ***
 `03.10.2021` _First Steps of Mod-System_
 
-We added a bit of the Moderation System to Tobor.
-
-_new commands;_
+We added a bit to the Moderation System to Tobor.
 
 `t?ban` Command to Ban Members
 

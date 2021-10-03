@@ -1,6 +1,6 @@
 ## тσвσя - мακıпɢ Dıscσяɔ εαƨıεя.
 ***
-Here's a full view of the Moderation-System of Tobor; _Updated `03.10.2021`_
+Here's a full view of the Moderation-System of Tobor; _`03.10.2021`_
 ***
 `t?ban` Command to Ban Members
 

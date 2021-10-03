@@ -1,10 +1,10 @@
 ## тσвσя - мακıпɢ Dıscσяɔ εαƨıεя.
 ***
-Version: v0.2
+Version: v0.3
 
 Creator: WhosShinu
 ***
-Most Recent Log; _Added Tobor Version `v0.2`_
+Most Recent Log; _Added Tobor Version `v0.3`_
 ***
 Welcome to the _Tobor_ Wiki on GitHub! Tobor is an Discord A.I. _BOT_ with many _(many)_ features.
 

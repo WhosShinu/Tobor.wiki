@@ -6,7 +6,7 @@ Creator: WhosShinu
 
 Designer: beansdoesart
 ***
-Most Recent Log; _Embeds & Settings_
+Most Recent Log; _Embeds & Settings_ + `v0.4`
 ***
 Welcome to the _Tobor_ Wiki on GitHub! Tobor is an Discord A.I. _BOT_ with many _(many)_ features.
 

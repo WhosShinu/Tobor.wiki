@@ -4,4 +4,4 @@ Tobor Credits;
 
 Coding; [WhosShinu](https://github.com/whosshinu)
 
-pretty empty here lol
+Designer; [beansdoesart](https://instagram.com/beansdoesart_)

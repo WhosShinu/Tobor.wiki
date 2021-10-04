@@ -1,4 +1,4 @@
-## Tobors features Wiki.
+## Tobor's features Wiki.
 ***
 1. Moderation-System;
 

@@ -1,4 +1,4 @@
-## тσвσя - мακıпɢ Dıscσяɔ εαƨıεя.
+## Tobors features Wiki.
 ***
 1. Moderation-System;
 

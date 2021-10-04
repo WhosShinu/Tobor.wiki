@@ -34,6 +34,6 @@ We added Embeds to Commands like `t?help` and we added Settings where you can se
 
 _(Set up things like Ban length [...])_
 
-`04.10.2021` _Version Update
+`04.10.2021` _Version Update_
 
 Updated Tobor Version to Version `v0.4`

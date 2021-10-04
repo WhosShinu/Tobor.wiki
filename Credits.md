@@ -1,4 +1,4 @@
-## тσвσя - мακıпɢ Dıscσяɔ εαƨıεя.
+## Tobor Credits.
 ***
 Tobor Credits;
 

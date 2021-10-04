@@ -1,4 +1,4 @@
-## тσвσя - мακıпɢ Dıscσяɔ εαƨıεя.
+## Update-Log.
 ***
 Tobor Update-Log
 ***
@@ -28,4 +28,12 @@ Updated Tobor to Version `v0.2`
 
 Updated Tobor to Version `v0.3`
 ***
-`04.10.2021` _///_
+`04.10.2021` _Embeds & Settings_
+
+We added Embeds to Commands like `t?help` and we added Settings where you can set up stuff for Tobor.
+
+_(Set up things like Ban length [...])_
+
+`04.10.2021` _Version Update
+
+Updated Tobor Version to Version `v0.4`
